@@ -1,0 +1,6 @@
+RUTA;Ruta del Kuchen;3.5;4
+RUTA;Sabores del Lago;4.0;3
+PASEO;Navegación Lago Llanquihue;2.5;Catamarán
+PASEO;Travesía Bahía de Puerto Varas;1.5;Lancha
+EXCURSION;Circuito Colonia Alemana;4.0;Museo de Frutillar
+EXCURSION;Ruta Patrimonial;3.0;Iglesia de Puerto Varas

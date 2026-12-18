@@ -1,0 +1,6 @@
+76111222-8;Guías Austral;+56911112222;Av. Costanera 100;Llanquihue;Los Lagos;Guía Turístico
+76222333-3;Transportes Llanquihue;+56922223333;Calle Baquedano 45;Llanquihue;Los Lagos;Transporte
+76333444-9;Sabores Locales;+56933334444;Av. Gramado 230;Puerto Varas;Los Lagos;Gastronomía
+76444555-4;Hostal Lago Azul;+56944445555;Pasaje Los Coihues 18;Frutillar;Los Lagos;Alojamiento
+76555666-K;Cocina del Sur;+56955556666;Calle del Lago 77;Puerto Varas;Los Lagos;Gastronomía
+76666777-5;Rutas Volcán;+56966667777;Av. Vicente Pérez Rosales 12;Ensenada;Los Lagos;Guía Turístico

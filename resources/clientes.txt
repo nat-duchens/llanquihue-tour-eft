@@ -1,0 +1,2 @@
+20550444-3;Natalie Duchens;+56987654321;Av. Longanizas 100;Llanquihue;Los Lagos;natalie@ejemplo.cl
+11222333-9;Harry Palma;+56987654324;Av. Siempreviva 742;Llanquihue;Los Lagos;harry@ejemplo.cl

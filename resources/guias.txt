@@ -1,0 +1,2 @@
+12345678-5;Juanito Pérez;+56987654322;Calle Lobo de Mar 123;Puerto Montt;Los Lagos;Rutas gastronómicas
+98765432-5;María González;+56987654333;Calle Ramitas 456;Puerto Varas;Los Lagos;Paseos lacustres
